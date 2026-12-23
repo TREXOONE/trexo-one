@@ -1,0 +1,17 @@
+backend:
+  name: github
+  repo: TREXOONE/trexo-one
+  branch: main
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+collections:
+    - name: "products"
+    label: "Products"
+    folder: "_products"
+    create: true
+    fields:
+            - {label: "Product Name", name: "title", widget: "string"}
+            - {label: "Price", name: "price", widget: "string"}
+            - {label: "Photo", name: "image", widget: "image"}
+            - {label: "Buy Link", name: "link", widget: "string"}
+            - {label: "Description", name: "body", widget: "markdown"}
